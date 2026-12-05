@@ -1,0 +1,2674 @@
+{
+  "schema": "iam-policy-lab/account-v1",
+  "synthetic": true,
+  "note": "Synthetic data from iam-policy-lab generate. Not a real account.",
+  "account_id": "111122223333",
+  "partition": "aws",
+  "external_accounts": [
+    "444455556666"
+  ],
+  "organization": {
+    "scp_levels": [
+      [
+        {
+          "name": "FullAWSAccess",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "*",
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "name": "FullAWSAccess",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "*",
+                "Resource": "*"
+              }
+            ]
+          }
+        },
+        {
+          "name": "DenyLeaveAndTrailTamper",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Deny",
+                "Action": [
+                  "organizations:LeaveOrganization"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ]
+    ],
+    "rcp_levels": [
+      [
+        {
+          "name": "RCPFullAWSAccess",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Principal": "*",
+                "Action": "*",
+                "Resource": "*"
+              }
+            ]
+          }
+        },
+        {
+          "name": "RequireTLSForS3",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Deny",
+                "Principal": "*",
+                "Action": "s3:*",
+                "Resource": "*",
+                "Condition": {
+                  "BoolIfExists": {
+                    "aws:SecureTransport": "false"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    ]
+  },
+  "managed_policies": [
+    {
+      "name": "AdminAccess",
+      "arn": "arn:aws:iam::111122223333:policy/AdminAccess",
+      "document": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Action": "*",
+            "Resource": "*"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DevBoundary",
+      "arn": "arn:aws:iam::111122223333:policy/DevBoundary",
+      "document": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Action": [
+              "s3:*",
+              "logs:*",
+              "cloudwatch:*",
+              "dynamodb:*"
+            ],
+            "Resource": "*"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ReadAppData",
+      "arn": "arn:aws:iam::111122223333:policy/ReadAppData",
+      "document": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Action": [
+              "s3:GetObject",
+              "s3:ListBucket"
+            ],
+            "Resource": [
+              "arn:aws:s3:::example-app-data",
+              "arn:aws:s3:::example-app-data/*"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "LogsWriter",
+      "arn": "arn:aws:iam::111122223333:policy/LogsWriter",
+      "document": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Action": [
+              "logs:CreateLogStream",
+              "logs:PutLogEvents"
+            ],
+            "Resource": "arn:aws:logs:us-east-1:111122223333:log-group:/app/*"
+          }
+        ]
+      }
+    },
+    {
+      "name": "team-policy-01",
+      "arn": "arn:aws:iam::111122223333:policy/team-policy-01",
+      "document": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Action": "logs:DescribeLogGroups",
+            "Resource": "*"
+          }
+        ]
+      }
+    },
+    {
+      "name": "team-policy-02",
+      "arn": "arn:aws:iam::111122223333:policy/team-policy-02",
+      "document": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Action": "logs:DescribeLogGroups",
+            "Resource": "*"
+          }
+        ]
+      }
+    },
+    {
+      "name": "team-policy-03",
+      "arn": "arn:aws:iam::111122223333:policy/team-policy-03",
+      "document": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Action": "logs:DescribeLogGroups",
+            "Resource": "*"
+          }
+        ]
+      }
+    },
+    {
+      "name": "legacy-policy-01",
+      "arn": "arn:aws:iam::111122223333:policy/legacy-policy-01",
+      "document": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Action": "logs:DescribeLogGroups",
+            "Resource": "*"
+          }
+        ]
+      },
+      "other_versions": [
+        {
+          "id": "v1",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "*",
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "legacy-policy-02",
+      "arn": "arn:aws:iam::111122223333:policy/legacy-policy-02",
+      "document": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Action": "logs:DescribeLogGroups",
+            "Resource": "*"
+          }
+        ]
+      },
+      "other_versions": [
+        {
+          "id": "v1",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "*",
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "team-group-01",
+      "managed": [],
+      "inline": [
+        {
+          "name": "manage-self",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:AttachGroupPolicy",
+                "Resource": "arn:aws:iam::111122223333:group/team-group-01"
+              }
+            ]
+          }
+        }
+      ],
+      "members": [
+        "build-05"
+      ]
+    },
+    {
+      "name": "team-group-02",
+      "managed": [],
+      "inline": [
+        {
+          "name": "manage-self",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:AttachGroupPolicy",
+                "Resource": "arn:aws:iam::111122223333:group/team-group-02"
+              }
+            ]
+          }
+        }
+      ],
+      "members": [
+        "web-06"
+      ]
+    },
+    {
+      "name": "team-group-03",
+      "managed": [],
+      "inline": [
+        {
+          "name": "manage-self",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PutGroupPolicy",
+                "Resource": "arn:aws:iam::111122223333:group/team-group-03"
+              }
+            ]
+          }
+        }
+      ],
+      "members": [
+        "dev-11"
+      ]
+    },
+    {
+      "name": "team-group-04",
+      "managed": [],
+      "inline": [
+        {
+          "name": "manage-self",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PutGroupPolicy",
+                "Resource": "arn:aws:iam::111122223333:group/team-group-04"
+              }
+            ]
+          }
+        }
+      ],
+      "members": [
+        "build-06"
+      ]
+    },
+    {
+      "name": "admins-01",
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "members": []
+    }
+  ],
+  "users": [
+    {
+      "name": "data-01",
+      "managed": [
+        "ReadAppData"
+      ],
+      "inline": [],
+      "boundary": null,
+      "console": true,
+      "tags": {
+        "team": "data"
+      }
+    },
+    {
+      "name": "ml-01",
+      "managed": [
+        "ReadAppData"
+      ],
+      "inline": [],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "ml"
+      }
+    },
+    {
+      "name": "ml-02",
+      "managed": [
+        "ReadAppData"
+      ],
+      "inline": [],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "ml"
+      }
+    },
+    {
+      "name": "qa-01",
+      "managed": [
+        "ReadAppData"
+      ],
+      "inline": [],
+      "boundary": null,
+      "console": true,
+      "tags": {
+        "team": "qa"
+      }
+    },
+    {
+      "name": "dev-01",
+      "managed": [
+        "ReadAppData"
+      ],
+      "inline": [],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "dev"
+      }
+    },
+    {
+      "name": "data-02",
+      "managed": [],
+      "inline": [
+        {
+          "name": "bucket-admin",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "s3:*",
+                "Resource": [
+                  "arn:aws:s3:::example-data-02",
+                  "arn:aws:s3:::example-data-02/*"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "data"
+      }
+    },
+    {
+      "name": "dev-02",
+      "managed": [],
+      "inline": [
+        {
+          "name": "pass-one",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PassRole",
+                "Resource": "arn:aws:iam::111122223333:role/app-04",
+                "Condition": {
+                  "StringEquals": {
+                    "iam:PassedToService": "lambda.amazonaws.com"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "dev"
+      }
+    },
+    {
+      "name": "dev-03",
+      "managed": [],
+      "inline": [
+        {
+          "name": "pass-one",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PassRole",
+                "Resource": "arn:aws:iam::111122223333:role/app-05",
+                "Condition": {
+                  "StringEquals": {
+                    "iam:PassedToService": "lambda.amazonaws.com"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "dev"
+      }
+    },
+    {
+      "name": "dev-04",
+      "managed": [],
+      "inline": [
+        {
+          "name": "own-keys",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "iam:CreateAccessKey",
+                  "iam:ListAccessKeys"
+                ],
+                "Resource": "arn:aws:iam::111122223333:user/${aws:username}"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "dev"
+      }
+    },
+    {
+      "name": "dev-05",
+      "managed": [],
+      "inline": [
+        {
+          "name": "self-readonly",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:AttachUserPolicy",
+                "Resource": "arn:aws:iam::111122223333:user/dev-05",
+                "Condition": {
+                  "ArnEquals": {
+                    "iam:PolicyARN": "arn:aws:iam::111122223333:policy/ReadAppData"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "dev"
+      }
+    },
+    {
+      "name": "web-01",
+      "managed": [
+        "team-policy-01"
+      ],
+      "inline": [
+        {
+          "name": "edit-own",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:CreatePolicyVersion",
+                "Resource": "arn:aws:iam::111122223333:policy/team-policy-01"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": "DevBoundary",
+      "console": false,
+      "tags": {
+        "team": "web"
+      }
+    },
+    {
+      "name": "qa-02",
+      "managed": [],
+      "inline": [
+        {
+          "name": "lambda-dev",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PassRole",
+                "Resource": "arn:aws:iam::111122223333:role/ec2-ops-01"
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "lambda:CreateFunction",
+                  "lambda:InvokeFunction"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "qa"
+      }
+    },
+    {
+      "name": "web-02",
+      "managed": [],
+      "inline": [],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "web"
+      }
+    },
+    {
+      "name": "dev-06",
+      "managed": [],
+      "inline": [
+        {
+          "name": "self-attach",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:AttachUserPolicy",
+                "Resource": "arn:aws:iam::111122223333:user/dev-06"
+              }
+            ]
+          }
+        },
+        {
+          "name": "guard",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Deny",
+                "Action": "iam:*",
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "dev"
+      }
+    },
+    {
+      "name": "qa-03",
+      "managed": [],
+      "inline": [
+        {
+          "name": "ops",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "ec2:TerminateInstances",
+                  "ec2:DescribeInstances"
+                ],
+                "Resource": "*",
+                "Condition": {
+                  "Bool": {
+                    "aws:MultiFactorAuthPresent": "true"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "qa"
+      }
+    },
+    {
+      "name": "ml-03",
+      "managed": [
+        "ReadAppData"
+      ],
+      "inline": [
+        {
+          "name": "require-mfa",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Sid": "DenyAllUsersNotUsingMFA",
+                "Effect": "Deny",
+                "NotAction": "iam:*",
+                "Resource": "*",
+                "Condition": {
+                  "BoolIfExists": {
+                    "aws:MultiFactorAuthPresent": "false"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "ml"
+      }
+    },
+    {
+      "name": "qa-04",
+      "managed": [],
+      "inline": [
+        {
+          "name": "everything",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "*",
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "qa"
+      }
+    },
+    {
+      "name": "build-01",
+      "managed": [],
+      "inline": [
+        {
+          "name": "everything",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "*",
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "build"
+      }
+    },
+    {
+      "name": "analyst-01",
+      "managed": [],
+      "inline": [
+        {
+          "name": "not-iam",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "NotAction": [
+                  "iam:*",
+                  "sts:*",
+                  "lambda:*",
+                  "organizations:*"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "analyst"
+      }
+    },
+    {
+      "name": "dev-07",
+      "managed": [],
+      "inline": [
+        {
+          "name": "not-iam",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "NotAction": [
+                  "iam:*",
+                  "sts:*",
+                  "lambda:*",
+                  "organizations:*"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "dev"
+      }
+    },
+    {
+      "name": "analyst-02",
+      "managed": [],
+      "inline": [
+        {
+          "name": "ops-danger",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "ec2:TerminateInstances",
+                  "cloudtrail:StopLogging"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "analyst"
+      }
+    },
+    {
+      "name": "web-03",
+      "managed": [],
+      "inline": [
+        {
+          "name": "ops-danger",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "rds:DeleteDBInstance",
+                  "s3:DeleteBucket"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "web"
+      }
+    },
+    {
+      "name": "analyst-03",
+      "managed": [],
+      "inline": [
+        {
+          "name": "ops-danger",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "cloudtrail:StopLogging",
+                  "kms:ScheduleKeyDeletion"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "analyst"
+      }
+    },
+    {
+      "name": "build-02",
+      "managed": [
+        "team-policy-02"
+      ],
+      "inline": [
+        {
+          "name": "edit-own",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:CreatePolicyVersion",
+                "Resource": "arn:aws:iam::111122223333:policy/team-policy-02"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "build"
+      }
+    },
+    {
+      "name": "data-03",
+      "managed": [
+        "team-policy-03"
+      ],
+      "inline": [
+        {
+          "name": "edit-own",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:CreatePolicyVersion",
+                "Resource": "arn:aws:iam::111122223333:policy/team-policy-03"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "data"
+      }
+    },
+    {
+      "name": "data-04",
+      "managed": [
+        "legacy-policy-01"
+      ],
+      "inline": [
+        {
+          "name": "set-default",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:SetDefaultPolicyVersion",
+                "Resource": "arn:aws:iam::111122223333:policy/legacy-policy-01"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "data"
+      }
+    },
+    {
+      "name": "ops-01",
+      "managed": [
+        "legacy-policy-02"
+      ],
+      "inline": [
+        {
+          "name": "set-default",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:SetDefaultPolicyVersion",
+                "Resource": "arn:aws:iam::111122223333:policy/legacy-policy-02"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "ops"
+      }
+    },
+    {
+      "name": "build-03",
+      "managed": [],
+      "inline": [
+        {
+          "name": "deploy",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PassRole",
+                "Resource": "arn:aws:iam::111122223333:role/ec2-admin-01"
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "ec2:RunInstances"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "build"
+      }
+    },
+    {
+      "name": "ml-04",
+      "managed": [],
+      "inline": [
+        {
+          "name": "deploy",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PassRole",
+                "Resource": "arn:aws:iam::111122223333:role/ec2-admin-02"
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "ec2:RunInstances"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "ml"
+      }
+    },
+    {
+      "name": "ml-05",
+      "managed": [],
+      "inline": [
+        {
+          "name": "deploy",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PassRole",
+                "Resource": "arn:aws:iam::111122223333:role/lambda-admin-01"
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "lambda:CreateFunction",
+                  "lambda:InvokeFunction"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "ml"
+      }
+    },
+    {
+      "name": "analyst-04",
+      "managed": [],
+      "inline": [
+        {
+          "name": "deploy",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PassRole",
+                "Resource": "arn:aws:iam::111122223333:role/lambda-admin-02"
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "lambda:CreateFunction",
+                  "lambda:CreateEventSourceMapping"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "analyst"
+      }
+    },
+    {
+      "name": "ops-02",
+      "managed": [],
+      "inline": [
+        {
+          "name": "deploy",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PassRole",
+                "Resource": "arn:aws:iam::111122223333:role/glue-admin-01"
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "glue:CreateDevEndpoint"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "ops"
+      }
+    },
+    {
+      "name": "ops-03",
+      "managed": [],
+      "inline": [
+        {
+          "name": "deploy",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PassRole",
+                "Resource": "arn:aws:iam::111122223333:role/glue-admin-02"
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "glue:CreateDevEndpoint"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "ops"
+      }
+    },
+    {
+      "name": "dev-08",
+      "managed": [],
+      "inline": [
+        {
+          "name": "deploy",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PassRole",
+                "Resource": "arn:aws:iam::111122223333:role/cloudformation-admin-01"
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "cloudformation:CreateStack"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "dev"
+      }
+    },
+    {
+      "name": "qa-05",
+      "managed": [],
+      "inline": [
+        {
+          "name": "deploy",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PassRole",
+                "Resource": "arn:aws:iam::111122223333:role/datapipeline-admin-01"
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "datapipeline:CreatePipeline",
+                  "datapipeline:PutPipelineDefinition"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "qa"
+      }
+    },
+    {
+      "name": "ops-admin-01",
+      "managed": [],
+      "inline": [
+        {
+          "name": "full",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "*",
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": true,
+      "tags": {
+        "team": "ops"
+      }
+    },
+    {
+      "name": "build-04",
+      "managed": [],
+      "inline": [
+        {
+          "name": "helpdesk",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:CreateAccessKey",
+                "Resource": "arn:aws:iam::111122223333:user/ops-admin-01"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "build"
+      }
+    },
+    {
+      "name": "ops-admin-02",
+      "managed": [],
+      "inline": [
+        {
+          "name": "full",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "*",
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": true,
+      "tags": {
+        "team": "ops"
+      }
+    },
+    {
+      "name": "ml-06",
+      "managed": [],
+      "inline": [
+        {
+          "name": "helpdesk",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:CreateAccessKey",
+                "Resource": "arn:aws:iam::111122223333:user/ops-admin-02"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "ml"
+      }
+    },
+    {
+      "name": "ops-admin-03",
+      "managed": [],
+      "inline": [
+        {
+          "name": "full",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "*",
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "ops"
+      }
+    },
+    {
+      "name": "dev-09",
+      "managed": [],
+      "inline": [
+        {
+          "name": "helpdesk",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:CreateLoginProfile",
+                "Resource": "arn:aws:iam::111122223333:user/ops-admin-03"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "dev"
+      }
+    },
+    {
+      "name": "ops-admin-04",
+      "managed": [],
+      "inline": [
+        {
+          "name": "full",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "*",
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "ops"
+      }
+    },
+    {
+      "name": "web-04",
+      "managed": [],
+      "inline": [
+        {
+          "name": "helpdesk",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:CreateLoginProfile",
+                "Resource": "arn:aws:iam::111122223333:user/ops-admin-04"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "web"
+      }
+    },
+    {
+      "name": "ops-admin-05",
+      "managed": [],
+      "inline": [
+        {
+          "name": "full",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "*",
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": true,
+      "tags": {
+        "team": "ops"
+      }
+    },
+    {
+      "name": "qa-06",
+      "managed": [],
+      "inline": [
+        {
+          "name": "helpdesk",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:UpdateLoginProfile",
+                "Resource": "arn:aws:iam::111122223333:user/ops-admin-05"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "qa"
+      }
+    },
+    {
+      "name": "dev-10",
+      "managed": [],
+      "inline": [
+        {
+          "name": "self-service",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:AttachUserPolicy",
+                "Resource": "arn:aws:iam::111122223333:user/dev-10"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "dev"
+      }
+    },
+    {
+      "name": "ml-07",
+      "managed": [],
+      "inline": [
+        {
+          "name": "self-service",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:AttachUserPolicy",
+                "Resource": "arn:aws:iam::111122223333:user/ml-07"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "ml"
+      }
+    },
+    {
+      "name": "qa-07",
+      "managed": [],
+      "inline": [
+        {
+          "name": "self-service",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PutUserPolicy",
+                "Resource": "arn:aws:iam::111122223333:user/qa-07"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "qa"
+      }
+    },
+    {
+      "name": "web-05",
+      "managed": [],
+      "inline": [
+        {
+          "name": "self-service",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PutUserPolicy",
+                "Resource": "arn:aws:iam::111122223333:user/web-05"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "web"
+      }
+    },
+    {
+      "name": "build-05",
+      "managed": [],
+      "inline": [],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "build"
+      }
+    },
+    {
+      "name": "web-06",
+      "managed": [],
+      "inline": [],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "web"
+      }
+    },
+    {
+      "name": "dev-11",
+      "managed": [],
+      "inline": [],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "dev"
+      }
+    },
+    {
+      "name": "build-06",
+      "managed": [],
+      "inline": [],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "build"
+      }
+    },
+    {
+      "name": "dev-12",
+      "managed": [],
+      "inline": [
+        {
+          "name": "role-admin",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:AttachRolePolicy",
+                "Resource": "arn:aws:iam::111122223333:role/helper-01"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "dev"
+      }
+    },
+    {
+      "name": "qa-08",
+      "managed": [],
+      "inline": [
+        {
+          "name": "role-admin",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:AttachRolePolicy",
+                "Resource": "arn:aws:iam::111122223333:role/helper-02"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "qa"
+      }
+    },
+    {
+      "name": "ops-04",
+      "managed": [],
+      "inline": [
+        {
+          "name": "role-admin",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:PutRolePolicy",
+                "Resource": "arn:aws:iam::111122223333:role/helper-03"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "ops"
+      }
+    },
+    {
+      "name": "analyst-05",
+      "managed": [],
+      "inline": [
+        {
+          "name": "join",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "iam:AddUserToGroup",
+                "Resource": "arn:aws:iam::111122223333:group/admins-01"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "analyst"
+      }
+    },
+    {
+      "name": "data-05",
+      "managed": [],
+      "inline": [
+        {
+          "name": "trust-edit",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "iam:UpdateAssumeRolePolicy",
+                  "sts:AssumeRole"
+                ],
+                "Resource": "arn:aws:iam::111122223333:role/deploy-admin-01"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "data"
+      }
+    },
+    {
+      "name": "dev-13",
+      "managed": [],
+      "inline": [
+        {
+          "name": "hotfix",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "lambda:UpdateFunctionCode",
+                "Resource": "arn:aws:lambda:us-east-1:111122223333:function:fn-admin-01-fn"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "dev"
+      }
+    },
+    {
+      "name": "dev-14",
+      "managed": [],
+      "inline": [],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "dev"
+      }
+    },
+    {
+      "name": "analyst-06",
+      "managed": [],
+      "inline": [],
+      "boundary": null,
+      "console": false,
+      "tags": {
+        "team": "analyst"
+      }
+    }
+  ],
+  "roles": [
+    {
+      "name": "admin-breakglass",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": "arn:aws:iam::111122223333:root"
+            },
+            "Action": "sts:AssumeRole",
+            "Condition": {
+              "Bool": {
+                "aws:MultiFactorAuthPresent": "true"
+              }
+            }
+          }
+        ]
+      },
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "app-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "ec2.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "ReadAppData",
+        "LogsWriter"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "app-02",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "lambda.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "ReadAppData",
+        "LogsWriter"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "app-03",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "ec2.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "ReadAppData",
+        "LogsWriter"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "app-04",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "lambda.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "LogsWriter"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "app-05",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "lambda.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "LogsWriter"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "ec2-ops-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "ec2.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "ops-mfa-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": "arn:aws:iam::111122223333:user/web-02"
+            },
+            "Action": "sts:AssumeRole",
+            "Condition": {
+              "Bool": {
+                "aws:MultiFactorAuthPresent": "true"
+              }
+            }
+          }
+        ]
+      },
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "partner-audit-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": "arn:aws:iam::444455556666:root"
+            },
+            "Action": "sts:AssumeRole",
+            "Condition": {
+              "StringEquals": {
+                "sts:ExternalId": "example-external-id"
+              }
+            }
+          }
+        ]
+      },
+      "managed": [
+        "ReadAppData"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "app-06",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "lambda.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [],
+      "inline": [
+        {
+          "name": "decrypt",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": "kms:Decrypt",
+                "Resource": "*",
+                "Condition": {
+                  "StringEquals": {
+                    "kms:ViaService": "s3.us-east-1.amazonaws.com"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null
+    },
+    {
+      "name": "ci-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "codebuild.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [],
+      "inline": [
+        {
+          "name": "pass-any",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "iam:PassRole",
+                  "iam:GetRole"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null
+    },
+    {
+      "name": "worker-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "ecs-tasks.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [],
+      "inline": [
+        {
+          "name": "decrypt-all",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "kms:Decrypt",
+                  "kms:GenerateDataKey"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null
+    },
+    {
+      "name": "worker-02",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "ecs-tasks.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [],
+      "inline": [
+        {
+          "name": "decrypt-all",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "kms:Decrypt",
+                  "kms:GenerateDataKey"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null
+    },
+    {
+      "name": "vendor-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": "444455556666"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "ReadAppData"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "ec2-admin-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "ec2.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "ec2-admin-02",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "ec2.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "lambda-admin-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "lambda.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "lambda-admin-02",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "lambda.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "glue-admin-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "glue.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "glue-admin-02",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "glue.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "cloudformation-admin-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "cloudformation.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "datapipeline-admin-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "datapipeline.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "helper-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": "arn:aws:iam::111122223333:user/dev-12"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "ReadAppData"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "helper-02",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": "arn:aws:iam::111122223333:user/qa-08"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "ReadAppData"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "helper-03",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": "arn:aws:iam::111122223333:user/ops-04"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "ReadAppData"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "deploy-admin-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "cloudformation.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "fn-admin-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "lambda.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "ops-direct-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": "arn:aws:iam::111122223333:user/dev-14"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "ops-direct-02",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": "arn:aws:iam::111122223333:user/analyst-06"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [
+        "AdminAccess"
+      ],
+      "inline": [],
+      "boundary": null
+    },
+    {
+      "name": "reporting-01",
+      "trust": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "lambda.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "managed": [],
+      "inline": [
+        {
+          "name": "reporting",
+          "document": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Sid": "S3",
+                "Effect": "Allow",
+                "Action": "s3:*",
+                "Resource": [
+                  "arn:aws:s3:::example-reports",
+                  "arn:aws:s3:::example-reports/*"
+                ]
+              },
+              {
+                "Sid": "Orders",
+                "Effect": "Allow",
+                "Action": "dynamodb:*",
+                "Resource": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders"
+              },
+              {
+                "Sid": "Logs",
+                "Effect": "Allow",
+                "Action": [
+                  "logs:CreateLogStream",
+                  "logs:PutLogEvents",
+                  "logs:CreateLogGroup"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "boundary": null
+    }
+  ],
+  "resources": [
+    {
+      "arn": "arn:aws:s3:::example-app-data",
+      "type": "s3",
+      "policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Sid": "DenyInsecure",
+            "Effect": "Deny",
+            "Principal": "*",
+            "Action": "s3:*",
+            "Resource": [
+              "arn:aws:s3:::example-app-data",
+              "arn:aws:s3:::example-app-data/*"
+            ],
+            "Condition": {
+              "Bool": {
+                "aws:SecureTransport": "false"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "arn": "arn:aws:sqs:us-east-1:111122223333:queue-01",
+      "type": "sqs",
+      "policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "sqs:SendMessage",
+            "Resource": "*",
+            "Condition": {
+              "StringEquals": {
+                "aws:PrincipalOrgID": "o-exampleorgid"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "arn": "arn:aws:s3:::example-vpc-bucket-01",
+      "type": "s3",
+      "policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::example-vpc-bucket-01/*",
+            "Condition": {
+              "StringEquals": {
+                "aws:SourceVpce": "vpce-1a2b3c4d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "arn": "arn:aws:sqs:us-east-1:111122223333:sqs-01",
+      "type": "sqs",
+      "policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "sqs:SendMessage",
+            "Resource": "arn:aws:sqs:us-east-1:111122223333:sqs-01"
+          }
+        ]
+      }
+    },
+    {
+      "arn": "arn:aws:sns:us-east-1:111122223333:sns-01",
+      "type": "sns",
+      "policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "sns:Publish",
+            "Resource": "arn:aws:sns:us-east-1:111122223333:sns-01"
+          }
+        ]
+      }
+    },
+    {
+      "arn": "arn:aws:s3:::example-public-01",
+      "type": "s3",
+      "policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": [
+              "s3:GetObject"
+            ],
+            "Resource": "arn:aws:s3:::example-public-01/*"
+          }
+        ]
+      }
+    },
+    {
+      "arn": "arn:aws:s3:::example-public-02",
+      "type": "s3",
+      "policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": [
+              "s3:GetObject",
+              "s3:PutObject"
+            ],
+            "Resource": "arn:aws:s3:::example-public-02/*"
+          }
+        ]
+      }
+    }
+  ],
+  "functions": [
+    {
+      "arn": "arn:aws:lambda:us-east-1:111122223333:function:fn-admin-01-fn",
+      "role": "fn-admin-01"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "note": "Heuristic list for rule IAM005. These are actions this project treats as sensitive enough to want MFA when a human IAM user calls them. It is a judgment call, not an AWS list.",
+  "actions": [
+    "iam:CreateUser", "iam:DeleteUser", "iam:CreateAccessKey", "iam:CreateLoginProfile", "iam:UpdateLoginProfile",
+    "iam:AttachUserPolicy", "iam:PutUserPolicy", "iam:AttachRolePolicy", "iam:PutRolePolicy",
+    "iam:CreatePolicyVersion", "iam:SetDefaultPolicyVersion", "iam:UpdateAssumeRolePolicy",
+    "iam:DeactivateMFADevice", "organizations:LeaveOrganization", "kms:ScheduleKeyDeletion", "kms:DisableKey",
+    "s3:DeleteBucket", "s3:PutBucketPolicy", "ec2:TerminateInstances", "cloudtrail:StopLogging",
+    "cloudtrail:DeleteTrail", "rds:DeleteDBInstance", "guardduty:DeleteDetector"
+  ]
+}

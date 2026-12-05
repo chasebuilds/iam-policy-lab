@@ -1,0 +1,3129 @@
+{
+  "synthetic": true,
+  "principal": "arn:aws:iam::111122223333:role/reporting-01",
+  "Records": [
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-01T02:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-01T03:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-01T02:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-01T05:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-01T03:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-01T05:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-02T06:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-02T02:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-02T07:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-02T04:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-02T05:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-03T04:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-03T01:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-03T07:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-03T03:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-03T09:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-04T09:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-04T09:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-04T09:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-04T07:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-05T06:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-05T07:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-05T05:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-05T04:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-05T02:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-06T05:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-06T07:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-06T03:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-06T01:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-06T04:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-07T03:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-07T09:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-07T04:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-07T04:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-08T07:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-08T08:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-08T07:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-08T08:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-08T07:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-09T04:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-09T03:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-09T04:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-09T02:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-10T09:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-10T09:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-10T01:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-10T03:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-11T09:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-11T06:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-11T05:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-11T06:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-11T04:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-12T08:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-12T09:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-12T06:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-12T02:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-12T03:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-13T07:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-13T09:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-13T02:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-13T05:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-13T02:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-14T05:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-14T01:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-14T01:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-14T02:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-15T04:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-15T07:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-15T08:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-15T04:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-15T02:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-15T07:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-16T05:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-16T08:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-16T04:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-16T01:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-16T05:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-17T06:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-17T06:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-17T02:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-18T04:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-18T09:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-18T06:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-18T09:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-18T04:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-19T02:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-19T08:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-19T06:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-19T05:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-20T03:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-20T05:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-20T02:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-20T02:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-20T01:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-21T05:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-21T02:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-21T01:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-21T05:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-21T06:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-21T03:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-22T06:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-22T03:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-22T03:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-22T02:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-23T05:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-23T04:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-23T01:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-23T09:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-23T04:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-24T07:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-24T01:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-24T04:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-24T02:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-24T08:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-25T09:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-25T09:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-25T07:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-25T08:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-25T07:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-26T06:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-26T03:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-26T05:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-26T07:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-26T02:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-27T01:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-27T06:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-27T08:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-27T04:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-27T08:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-28T04:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-28T06:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-28T05:00:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "Query",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:111122223333:table/example-orders",
+          "type": "AWS::Example::Resource"
+        }
+      ]
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-28T02:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "PutLogEvents",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-28T06:00:00Z",
+      "eventSource": "logs.amazonaws.com",
+      "eventName": "CreateLogStream",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-11-15T03:00:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "DeleteObject",
+      "errorCode": "AccessDenied",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::111122223333:assumed-role/reporting-01/report-run",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/reporting-01"
+          }
+        }
+      },
+      "recipientAccountId": "111122223333",
+      "resources": [
+        {
+          "ARN": "arn:aws:s3:::example-reports/daily/summary.csv"
+        }
+      ]
+    }
+  ]
+}

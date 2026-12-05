@@ -1,0 +1,393 @@
+{
+  "seed": 1,
+  "hardened": false,
+  "findings": [
+    {
+      "rule_id": "IAM001",
+      "locator": "managed/AdminAccess",
+      "note": "break-glass admin policy, intended"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/dev-04/inline/own-keys",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/dev-05/inline/self-readonly",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/web-01/inline/edit-own",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/dev-06/inline/self-attach",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM001",
+      "locator": "users/qa-04/inline/everything",
+      "note": ""
+    },
+    {
+      "rule_id": "IAM001",
+      "locator": "users/build-01/inline/everything",
+      "note": ""
+    },
+    {
+      "rule_id": "IAM002",
+      "locator": "roles/ci-01/inline/pass-any",
+      "note": ""
+    },
+    {
+      "rule_id": "IAM003",
+      "locator": "users/analyst-01/inline/not-iam",
+      "note": ""
+    },
+    {
+      "rule_id": "IAM003",
+      "locator": "users/dev-07/inline/not-iam",
+      "note": ""
+    },
+    {
+      "rule_id": "IAM004",
+      "locator": "resources/arn:aws:sqs:us-east-1:111122223333:sqs-01",
+      "note": ""
+    },
+    {
+      "rule_id": "IAM004",
+      "locator": "resources/arn:aws:sns:us-east-1:111122223333:sns-01",
+      "note": ""
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/analyst-02/inline/ops-danger",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/web-03/inline/ops-danger",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/analyst-03/inline/ops-danger",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM006",
+      "locator": "resources/arn:aws:s3:::example-public-01",
+      "note": ""
+    },
+    {
+      "rule_id": "IAM006",
+      "locator": "resources/arn:aws:s3:::example-public-02",
+      "note": ""
+    },
+    {
+      "rule_id": "IAM007",
+      "locator": "roles/worker-01/inline/decrypt-all",
+      "note": ""
+    },
+    {
+      "rule_id": "IAM007",
+      "locator": "roles/worker-02/inline/decrypt-all",
+      "note": ""
+    },
+    {
+      "rule_id": "IAM008",
+      "locator": "roles/vendor-01/trust",
+      "note": ""
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/build-02/inline/edit-own",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/data-03/inline/edit-own",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM001",
+      "locator": "managed/legacy-policy-01/versions/v1",
+      "note": "old admin version"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/data-04/inline/set-default",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM001",
+      "locator": "managed/legacy-policy-02/versions/v1",
+      "note": "old admin version"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/ops-01/inline/set-default",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM001",
+      "locator": "users/ops-admin-01/inline/full",
+      "note": "admin user (escalation target)"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/build-04/inline/helpdesk",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM001",
+      "locator": "users/ops-admin-02/inline/full",
+      "note": "admin user (escalation target)"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/ml-06/inline/helpdesk",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM001",
+      "locator": "users/ops-admin-03/inline/full",
+      "note": "admin user (escalation target)"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/dev-09/inline/helpdesk",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM001",
+      "locator": "users/ops-admin-04/inline/full",
+      "note": "admin user (escalation target)"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/web-04/inline/helpdesk",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM001",
+      "locator": "users/ops-admin-05/inline/full",
+      "note": "admin user (escalation target)"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/qa-06/inline/helpdesk",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/dev-10/inline/self-service",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/ml-07/inline/self-service",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/qa-07/inline/self-service",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/web-05/inline/self-service",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/dev-12/inline/role-admin",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/qa-08/inline/role-admin",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/ops-04/inline/role-admin",
+      "note": "sensitive action without MFA"
+    },
+    {
+      "rule_id": "IAM005",
+      "locator": "users/data-05/inline/trust-edit",
+      "note": "sensitive action without MFA"
+    }
+  ],
+  "escalations": [
+    {
+      "start": "user:build-02",
+      "technique": "PE01",
+      "note": ""
+    },
+    {
+      "start": "user:data-03",
+      "technique": "PE01",
+      "note": ""
+    },
+    {
+      "start": "user:data-04",
+      "technique": "PE02",
+      "note": ""
+    },
+    {
+      "start": "user:ops-01",
+      "technique": "PE02",
+      "note": ""
+    },
+    {
+      "start": "user:build-03",
+      "technique": "PE03",
+      "note": ""
+    },
+    {
+      "start": "user:ml-04",
+      "technique": "PE03",
+      "note": ""
+    },
+    {
+      "start": "user:ml-05",
+      "technique": "PE15",
+      "note": ""
+    },
+    {
+      "start": "user:analyst-04",
+      "technique": "PE16",
+      "note": ""
+    },
+    {
+      "start": "user:ops-02",
+      "technique": "PE18",
+      "note": ""
+    },
+    {
+      "start": "user:ops-03",
+      "technique": "PE18",
+      "note": ""
+    },
+    {
+      "start": "user:dev-08",
+      "technique": "PE20",
+      "note": ""
+    },
+    {
+      "start": "user:qa-05",
+      "technique": "PE21",
+      "note": ""
+    },
+    {
+      "start": "user:build-04",
+      "technique": "PE04",
+      "note": ""
+    },
+    {
+      "start": "user:ml-06",
+      "technique": "PE04",
+      "note": ""
+    },
+    {
+      "start": "user:dev-09",
+      "technique": "PE05",
+      "note": ""
+    },
+    {
+      "start": "user:web-04",
+      "technique": "PE05",
+      "note": ""
+    },
+    {
+      "start": "user:qa-06",
+      "technique": "PE06",
+      "note": ""
+    },
+    {
+      "start": "user:dev-10",
+      "technique": "PE07",
+      "note": ""
+    },
+    {
+      "start": "user:ml-07",
+      "technique": "PE07",
+      "note": ""
+    },
+    {
+      "start": "user:qa-07",
+      "technique": "PE10",
+      "note": ""
+    },
+    {
+      "start": "user:web-05",
+      "technique": "PE10",
+      "note": ""
+    },
+    {
+      "start": "user:build-05",
+      "technique": "PE08",
+      "note": ""
+    },
+    {
+      "start": "user:web-06",
+      "technique": "PE08",
+      "note": ""
+    },
+    {
+      "start": "user:dev-11",
+      "technique": "PE11",
+      "note": ""
+    },
+    {
+      "start": "user:build-06",
+      "technique": "PE11",
+      "note": ""
+    },
+    {
+      "start": "user:dev-12",
+      "technique": "PE09",
+      "note": ""
+    },
+    {
+      "start": "user:qa-08",
+      "technique": "PE09",
+      "note": ""
+    },
+    {
+      "start": "user:ops-04",
+      "technique": "PE12",
+      "note": ""
+    },
+    {
+      "start": "user:analyst-05",
+      "technique": "PE13",
+      "note": ""
+    },
+    {
+      "start": "user:data-05",
+      "technique": "PE14",
+      "note": ""
+    },
+    {
+      "start": "user:dev-13",
+      "technique": "PE17",
+      "note": ""
+    },
+    {
+      "start": "user:dev-14",
+      "technique": "AR00",
+      "note": ""
+    },
+    {
+      "start": "user:analyst-06",
+      "technique": "AR00",
+      "note": ""
+    }
+  ]
+}
