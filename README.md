@@ -195,6 +195,7 @@ These are the pages read while building the evaluator, the conformance set and t
 - [k8s-posture](https://github.com/chasebuilds/k8s-posture): offline Kubernetes manifest auditor with PSS, RBAC escalation paths and NetworkPolicy reachability.
 - [tf-plan-lint](https://github.com/chasebuilds/tf-plan-lint): offline Terraform plan JSON security and change-risk auditor
 - [mfa-audit](https://github.com/chasebuilds/mfa-audit): offline identity export auditor for MFA coverage and conditional access gaps
+- [s3-policy-lint](https://github.com/chasebuilds/s3-policy-lint): offline S3 bucket exposure auditor
 
 ## License
 
