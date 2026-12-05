@@ -1,0 +1,57 @@
+{
+  "label": "A small action-to-capability model based on publicly documented privilege-escalation techniques. It is a model, not a complete list, and it ignores many real preconditions (for example whether an instance profile exists, or service quotas).",
+  "sources": [
+    {
+      "id": "rhino",
+      "title": "AWS IAM Privilege Escalation - Methods and Mitigation (Spencer Gietzen, Rhino Security Labs)",
+      "url": "https://rhinosecuritylabs.com/aws/aws-privilege-escalation-methods-mitigation/"
+    }
+  ],
+  "techniques": [
+    {"id": "PE01", "source_ref": "rhino #1", "name": "Create a new version of an attached managed policy", "kind": "policy_version",
+     "requires": ["iam:CreatePolicyVersion"], "gives": "admin"},
+    {"id": "PE02", "source_ref": "rhino #2", "name": "Set an older, more permissive policy version as default", "kind": "set_default_version",
+     "requires": ["iam:SetDefaultPolicyVersion"], "gives": "admin"},
+    {"id": "PE03", "source_ref": "rhino #3", "name": "Pass a role to a new EC2 instance", "kind": "passrole_service",
+     "requires": ["iam:PassRole", "ec2:RunInstances"], "service": "ec2.amazonaws.com", "gives": "role"},
+    {"id": "PE04", "source_ref": "rhino #4", "name": "Create an access key for another user", "kind": "user_takeover",
+     "requires": ["iam:CreateAccessKey"], "gives": "user"},
+    {"id": "PE05", "source_ref": "rhino #5", "name": "Create a console login profile for another user", "kind": "user_takeover",
+     "requires": ["iam:CreateLoginProfile"], "target_console": false, "gives": "user"},
+    {"id": "PE06", "source_ref": "rhino #6", "name": "Reset another user's console password", "kind": "user_takeover",
+     "requires": ["iam:UpdateLoginProfile"], "target_console": true, "gives": "user"},
+    {"id": "PE07", "source_ref": "rhino #7", "name": "Attach a managed policy to yourself", "kind": "self_attach",
+     "requires": ["iam:AttachUserPolicy"], "gives": "admin"},
+    {"id": "PE08", "source_ref": "rhino #8", "name": "Attach a managed policy to your own group", "kind": "group_attach",
+     "requires": ["iam:AttachGroupPolicy"], "gives": "admin"},
+    {"id": "PE09", "source_ref": "rhino #9", "name": "Attach a managed policy to a role you can assume", "kind": "role_attach",
+     "requires": ["iam:AttachRolePolicy", "sts:AssumeRole"], "gives": "admin"},
+    {"id": "PE10", "source_ref": "rhino #10", "name": "Write an inline policy on yourself", "kind": "self_attach",
+     "requires": ["iam:PutUserPolicy"], "gives": "admin"},
+    {"id": "PE11", "source_ref": "rhino #11", "name": "Write an inline policy on your own group", "kind": "group_attach",
+     "requires": ["iam:PutGroupPolicy"], "gives": "admin"},
+    {"id": "PE12", "source_ref": "rhino #12", "name": "Write an inline policy on a role you can assume", "kind": "role_attach",
+     "requires": ["iam:PutRolePolicy", "sts:AssumeRole"], "gives": "admin"},
+    {"id": "PE13", "source_ref": "rhino #13", "name": "Add yourself to a more privileged group", "kind": "group_join",
+     "requires": ["iam:AddUserToGroup"], "gives": "group"},
+    {"id": "PE14", "source_ref": "rhino #14", "name": "Rewrite a role trust policy, then assume the role", "kind": "trust_rewrite",
+     "requires": ["iam:UpdateAssumeRolePolicy", "sts:AssumeRole"], "gives": "role"},
+    {"id": "PE15", "source_ref": "rhino #15", "name": "Pass a role to a new Lambda function and invoke it", "kind": "passrole_service",
+     "requires": ["iam:PassRole", "lambda:CreateFunction", "lambda:InvokeFunction"], "service": "lambda.amazonaws.com", "gives": "role"},
+    {"id": "PE16", "source_ref": "rhino #16", "name": "Pass a role to a new Lambda function triggered by an event source", "kind": "passrole_service",
+     "requires": ["iam:PassRole", "lambda:CreateFunction", "lambda:CreateEventSourceMapping"], "service": "lambda.amazonaws.com", "gives": "role"},
+    {"id": "PE17", "source_ref": "rhino #17", "name": "Replace the code of an existing Lambda function", "kind": "function_update",
+     "requires": ["lambda:UpdateFunctionCode"], "gives": "role"},
+    {"id": "PE18", "source_ref": "rhino #18", "name": "Pass a role to a new Glue development endpoint", "kind": "passrole_service",
+     "requires": ["iam:PassRole", "glue:CreateDevEndpoint"], "service": "glue.amazonaws.com", "gives": "role"},
+    {"id": "PE20", "source_ref": "rhino #20", "name": "Pass a role to a new CloudFormation stack", "kind": "passrole_service",
+     "requires": ["iam:PassRole", "cloudformation:CreateStack"], "service": "cloudformation.amazonaws.com", "gives": "role"},
+    {"id": "PE21", "source_ref": "rhino #21", "name": "Pass a role to a new Data Pipeline", "kind": "passrole_service",
+     "requires": ["iam:PassRole", "datapipeline:CreatePipeline", "datapipeline:PutPipelineDefinition"], "service": "datapipeline.amazonaws.com", "gives": "role"},
+    {"id": "AR00", "source_ref": "base edge", "name": "Assume a role whose trust policy allows you", "kind": "assume",
+     "requires": ["sts:AssumeRole"], "gives": "role"}
+  ],
+  "not_modeled": [
+    {"source_ref": "rhino #19", "name": "Update an existing Glue development endpoint (needs endpoint inventory)"}
+  ]
+}

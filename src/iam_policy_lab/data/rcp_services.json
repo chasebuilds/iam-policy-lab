@@ -1,0 +1,19 @@
+{
+  "note": "Service prefixes listed on the AWS Organizations page 'Resource control policies (RCPs)' (List of AWS services that support RCPs), read 2026-12-04. RCPs only apply to actions of these services.",
+  "source": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_rcps.html",
+  "prefixes": [
+    "appflow", "app-integrations", "appstream", "dsql", "bedrock-agentcore", "clouddirectory", "cloudfront",
+    "cloudsearch", "cloudwatch", "internetmonitor", "logs", "networkmonitor", "rum", "cognito-identity",
+    "cognito-idp", "comprehend", "comprehendmedical", "firehose", "devops-guru", "dynamodb", "dax",
+    "autoscaling", "ebs", "ecr", "ecr-public", "elasticfilesystem", "schemas", "gamelift", "inspector-scan",
+    "kendra", "kinesisvideo", "lexv2-runtime", "macie2", "managedblockchain", "grafana", "memorydb", "aoss",
+    "personalize", "polly", "s3", "securitylake", "sns", "swf", "sqs", "textract", "timestream-influxdb",
+    "transcribe", "translate", "workspaces", "agent-registry", "amplify", "appconfig",
+    "application-autoscaling", "auditmanager", "autoscaling-plans", "backup", "budgets", "cleanrooms",
+    "servicediscovery", "cloudtrail-data", "codeartifact", "codebuild", "codecommit", "codepipeline",
+    "compute-optimizer", "cost-optimization-hub", "events", "fms", "fis", "health", "rolesanywhere", "kms",
+    "refactor-spaces", "opensearch", "pricing", "pca-connector-ad", "acm-pca", "resiliencehub",
+    "resource-groups", "secretsmanager", "ssm-incidents", "sts", "signin", "signer", "support", "transfer",
+    "notifications", "wafv2", "xray"
+  ]
+}

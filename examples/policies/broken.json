@@ -1,0 +1,17 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "allow",
+      "Action": "s3:GetObject",
+      "NotAction": "s3:PutObject",
+      "Resource": "amzn-s3-demo-bucket/*"
+    },
+    {
+      "Effect": "Deny",
+      "Action": "ec2:*",
+      "Resource": "*",
+      "Condition": {"StringEqualz": {"aws:RequestedRegion": "us-east-1"}}
+    }
+  ]
+}
