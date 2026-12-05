@@ -193,6 +193,7 @@ These are the pages read while building the evaluator, the conformance set and t
 ## Related projects
 
 - [k8s-posture](https://github.com/chasebuilds/k8s-posture): offline Kubernetes manifest auditor with PSS, RBAC escalation paths and NetworkPolicy reachability.
+- [tf-plan-lint](https://github.com/chasebuilds/tf-plan-lint): offline Terraform plan JSON security and change-risk auditor
 
 ## License
 
