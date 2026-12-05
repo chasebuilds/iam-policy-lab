@@ -190,6 +190,10 @@ These are the pages read while building the evaluator, the conformance set and t
   - [the SARIF 2.1.0 JSON schema](https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json)
 - Escalation techniques: Rhino Security Labs, [AWS IAM privilege escalation methods and mitigation](https://rhinosecuritylabs.com/aws/aws-privilege-escalation-methods-mitigation/)
 
+## Related projects
+
+- [k8s-posture](https://github.com/chasebuilds/k8s-posture): offline Kubernetes manifest auditor with PSS, RBAC escalation paths and NetworkPolicy reachability.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
